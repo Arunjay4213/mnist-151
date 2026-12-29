@@ -10,7 +10,6 @@ p=argmin([*b" u@(:&hIWY!Wra./QZK1I-ffSx{3*}skoQS+&zwO0z&SsG}].b%Sv~"]**c_[11:21]
 
 ## Constraints
 
-- At most 154 bytes, weights included
 - Printable ASCII and newlines only
 - NumPy is the only import
 - No weight files or other data
